@@ -1,73 +1,63 @@
-# Welcome to your Lovable project
+# Prakhar Kishore — AI/ML Engineer & Developer
 
-## Project info
+This interactive portfolio showcases the work of Prakhar Kishore, a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning. The site highlights projects, skills, and experience in building intelligent systems with Python, TensorFlow, and scikit‑learn, alongside full‑stack development.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Profile
+- **Name:** Prakhar Kishore
+- **Focus:** AI/ML Engineer • Full‑Stack Developer
+- **Status:** Open to Opportunities
+- **Location (Education):** Majitar, Sikkim
+- **Graduation:** 2026 (B.Tech, Computer Science Engineering) — Sikkim Manipal Institute of Technology
+- **Specialization:** AI & Machine Learning
 
-## How can I edit this code?
+## Skills
+- **Programming:** Python, C, C++, JavaScript, Java, HTML, MySQL
+- **ML & Data Science:** TensorFlow, Scikit‑learn, NumPy, Pandas, Matplotlib, FastAPI
+- **Developer Tools:** GitHub, Linux, Flask, VS Code, Jupyter
+- **Cloud & Infrastructure:** Oracle Cloud, Cloud Infrastructure, Generative AI
 
-There are several ways of editing your application.
+### Certifications
+- Introduction to Programming with Python and Java
+- Machine Learning Training (Internshala)
+- Web Development
+- Mastering Generative AI & LLMs
+- Cloud Infrastructure (Oracle)
+- Responsible & Safe AI (NPTEL)
 
-**Use Lovable**
+## Projects
+- **AI for Natural Disaster Management:** End‑to‑end pipeline for flood forecasting, evacuation route planning, and damage assessment.
+	- Tech: Python, LSTM, CNN, Random Forest, SVM, IoT
+	- Highlights: Real‑time alerts, route optimization (A*, Dijkstra), semantic segmentation
+- **Movie Recommendation System:** Collaborative and content‑based filtering with a Flask web UI. [Code](https://github.com/Varun200410/Movie-Recommendation-System)
+- **Heart Disease Prediction:** Classification model with feature importance analysis. [Code](https://github.com/Varun200410/Heart-Disease-Prediction)
+- **Loan Status Prediction:** Eligibility classification and risk assessment. [Code](https://github.com/Varun200410/loan-_status-_prediction)
+- **Calories Burnt Prediction:** Regression for activity‑based calorie estimation. [Code](https://github.com/Varun200410/Calories-Burnt-Prediction)
+- **House Price Prediction:** Linear/Lasso/Ridge regression with feature engineering and metric optimization.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Experience
+- **Research Intern — NIT Silchar (Silchar, Assam):** Conducted AI/ML research under faculty guidance; worked on cutting‑edge machine learning projects.
+- **Software Intern — Hex Softwares Pvt Ltd (Nov 2025 – Dec 2025):** Built ML models (Iris Classification, House Price Prediction) and complete data preprocessing pipelines.
 
-Changes made via Lovable will be committed automatically to this repo.
+## Contact
+- **GitHub:** https://github.com/Varun200410
+- **LinkedIn:** https://www.linkedin.com/in/prakhar-kishore-130b30266
+- **Email:** prakharkishore8@gmail.com
+- **Phone:** 8102802004
 
-**Use your preferred IDE**
+## Development
+This portfolio is built with Vite, React, TypeScript, Tailwind CSS, and framer‑motion. To run locally:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```bash
+pnpm install
+pnpm dev
 ```
 
-**Edit a file directly in GitHub**
+For production:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+pnpm build
+```
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Notes
+- Favicon and social image are set to logo.png. Place the image at the project root or under public/ for stable production builds.
+- Edit content in src/components/ to update sections like skills, projects, and experience.
