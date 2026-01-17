@@ -125,15 +125,35 @@ const ExperienceSection = () => {
                   Majitar, Sikkim
                 </div>
                 
-                <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/10 text-accent rounded-lg text-sm font-medium mb-4">
+                <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/10 text-accent rounded-lg text-sm font-medium mb-4 w-fit">
                   <span>🎯</span>
                   Specialization: AI & Machine Learning
                 </div>
 
-                <div className="mt-auto pt-4 border-t border-border/30">
-                  <p className="text-sm text-muted-foreground">
-                    Focused on building practical ML systems and conducting research in artificial intelligence applications.
-                  </p>
+                {/* Relevant Coursework */}
+                <div className="mt-2">
+                  <p className="text-sm text-muted-foreground mb-3">Relevant Coursework:</p>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      "Data Structures",
+                      "Algorithms",
+                      "Machine Learning",
+                      "Deep Learning",
+                      "Neural Networks",
+                      "Computer Vision",
+                      "NLP",
+                      "Database Systems",
+                      "Statistics",
+                      "Linear Algebra"
+                    ].map((course) => (
+                      <span
+                        key={course}
+                        className="px-3 py-1.5 bg-secondary/80 text-secondary-foreground rounded-md text-xs font-medium hover:bg-accent hover:text-accent-foreground transition-colors cursor-default"
+                      >
+                        {course}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
