@@ -18,9 +18,10 @@ const ExperienceSection = () => {
           </h2>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-8">
+        <div className="grid lg:grid-cols-2 gap-8 items-stretch">
           {/* Experience */}
           <motion.div
+            className="h-full"
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -33,37 +34,66 @@ const ExperienceSection = () => {
               <h3 className="text-2xl font-semibold text-foreground">Work Experience</h3>
             </div>
 
-            <div className="relative pl-8 border-l-2 border-border/50">
-              <div className="absolute left-[-9px] top-0 w-4 h-4 rounded-full bg-accent border-4 border-background"></div>
-              
-              <div className="bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl p-6 hover:border-accent/30 transition-all duration-300">
-                <div className="flex items-center gap-2 text-accent text-sm font-medium mb-2">
-                  <Calendar className="w-4 h-4" />
-                  Nov 2025 – Dec 2025
-                </div>
-                <h4 className="text-xl font-semibold text-foreground mb-1">Software Intern</h4>
-                <p className="text-muted-foreground mb-4">Hex Softwares Pvt Ltd</p>
+            <div className="relative pl-8 border-l-2 border-border/50 space-y-6 h-[calc(100%-4rem)]">
+              {/* Research Intern - NIT Silchar */}
+              <div className="relative">
+                <div className="absolute left-[-25px] top-0 w-4 h-4 rounded-full bg-accent border-4 border-background"></div>
                 
-                <ul className="space-y-2 text-sm text-foreground/80">
-                  <li className="flex items-start gap-2">
-                    <span className="text-accent mt-1">▹</span>
-                    Developed ML models including Iris Classification & House Price Prediction
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-accent mt-1">▹</span>
-                    Built complete ML pipelines with proper data preprocessing
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-accent mt-1">▹</span>
-                    Gained hands-on experience in IT services and consultancy
-                  </li>
-                </ul>
+                <div className="bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl p-6 hover:border-accent/30 transition-all duration-300">
+                  <div className="flex items-center gap-2 text-accent text-sm font-medium mb-2">
+                    <Calendar className="w-4 h-4" />
+                    Research Intern
+                  </div>
+                  <h4 className="text-xl font-semibold text-foreground mb-1">Research Intern</h4>
+                  <p className="text-muted-foreground mb-2">NIT Silchar</p>
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground mb-4">
+                    <MapPin className="w-4 h-4" />
+                    Silchar, Assam
+                  </div>
+                  
+                  <ul className="space-y-2 text-sm text-foreground/80">
+                    <li className="flex items-start gap-2">
+                      <span className="text-accent mt-1">▹</span>
+                      Conducted research in AI/ML domain under faculty guidance
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="text-accent mt-1">▹</span>
+                      Worked on cutting-edge machine learning research projects
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* Hex Software Intern */}
+              <div className="relative">
+                <div className="absolute left-[-25px] top-0 w-4 h-4 rounded-full bg-muted border-4 border-background"></div>
+                
+                <div className="bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl p-6 hover:border-accent/30 transition-all duration-300">
+                  <div className="flex items-center gap-2 text-accent text-sm font-medium mb-2">
+                    <Calendar className="w-4 h-4" />
+                    Nov 2025 – Dec 2025
+                  </div>
+                  <h4 className="text-xl font-semibold text-foreground mb-1">Software Intern</h4>
+                  <p className="text-muted-foreground mb-4">Hex Softwares Pvt Ltd</p>
+                  
+                  <ul className="space-y-2 text-sm text-foreground/80">
+                    <li className="flex items-start gap-2">
+                      <span className="text-accent mt-1">▹</span>
+                      Developed ML models including Iris Classification & House Price Prediction
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="text-accent mt-1">▹</span>
+                      Built complete ML pipelines with proper data preprocessing
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </motion.div>
 
           {/* Education */}
           <motion.div
+            className="h-full"
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -76,10 +106,10 @@ const ExperienceSection = () => {
               <h3 className="text-2xl font-semibold text-foreground">Education</h3>
             </div>
 
-            <div className="relative pl-8 border-l-2 border-border/50">
+            <div className="relative pl-8 border-l-2 border-border/50 h-[calc(100%-4rem)]">
               <div className="absolute left-[-9px] top-0 w-4 h-4 rounded-full bg-accent border-4 border-background"></div>
               
-              <div className="bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl p-6 hover:border-accent/30 transition-all duration-300">
+              <div className="bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl p-6 hover:border-accent/30 transition-all duration-300 h-full flex flex-col">
                 <div className="flex items-center gap-2 text-accent text-sm font-medium mb-2">
                   <Calendar className="w-4 h-4" />
                   Graduating 2026
@@ -95,9 +125,15 @@ const ExperienceSection = () => {
                   Majitar, Sikkim
                 </div>
                 
-                <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/10 text-accent rounded-lg text-sm font-medium">
+                <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/10 text-accent rounded-lg text-sm font-medium mb-4">
                   <span>🎯</span>
                   Specialization: AI & Machine Learning
+                </div>
+
+                <div className="mt-auto pt-4 border-t border-border/30">
+                  <p className="text-sm text-muted-foreground">
+                    Focused on building practical ML systems and conducting research in artificial intelligence applications.
+                  </p>
                 </div>
               </div>
             </div>
