@@ -38,7 +38,7 @@ const Navbar = () => {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <a href="#" className="text-xl font-bold text-foreground">
-              PK<span className="text-accent">.</span>
+              YD<span className="text-accent">.</span>
             </a>
 
             {/* Desktop Nav */}
@@ -53,7 +53,7 @@ const Navbar = () => {
                 </a>
               ))}
               <Button variant="default" size="sm" asChild>
-                <a href="mailto:prakharkishore8@gmail.com">Hire Me</a>
+                <a href="mailto:yashdoifode@gmail.com">Hire Me</a>
               </Button>
             </div>
 
@@ -92,7 +92,7 @@ const Navbar = () => {
                 </motion.a>
               ))}
               <Button variant="default" size="lg" asChild className="mt-4">
-                <a href="mailto:prakharkishore8@gmail.com" onClick={() => setIsMobileMenuOpen(false)}>
+                <a href="mailto:yashdoifode@gmail.com" onClick={() => setIsMobileMenuOpen(false)}>
                   Hire Me
                 </a>
               </Button>

@@ -3,50 +3,48 @@ import { Code2, Database, Brain, Cloud, Award, Wrench } from "lucide-react";
 
 const skillCategories = [
   {
-    title: "Programming",
+    title: "Frontend Development",
     icon: Code2,
-    skills: ["Python", "C", "C++", "JavaScript", "Java", "HTML", "MySQL"],
+    skills: ["React.js", "Angular", "JavaScript (ES6+)", "TypeScript", "Redux", "Formik", "Material-UI", "HTML5", "CSS3"],
     color: "from-blue-500 to-indigo-600"
   },
   {
-    title: "ML & Data Science",
-    icon: Brain,
-    skills: ["TensorFlow", "Scikit-learn", "NumPy", "Pandas", "Matplotlib", "FastAPI"],
+    title: "Backend & Databases",
+    icon: Database,
+    skills: ["Node.js", "MySQL", "MongoDB"],
     color: "from-purple-500 to-pink-600"
+  },
+  {
+    title: "Low-Code Development",
+    icon: Brain,
+    skills: ["OutSystems", "Rapid Application Development"],
+    color: "from-emerald-500 to-teal-600"
   },
   {
     title: "Developer Tools",
     icon: Wrench,
-    skills: ["GitHub", "Linux", "Flask", "VS Code", "Jupyter"],
-    color: "from-emerald-500 to-teal-600"
-  },
-  {
-    title: "Cloud & Infrastructure",
-    icon: Cloud,
-    skills: ["Oracle Cloud", "Cloud Infrastructure", "Generative AI"],
+    skills: ["Git", "GitHub", "VS Code", "REST APIs", "Agile"],
     color: "from-orange-500 to-amber-600"
   }
 ];
 
 const certifications = [
-  "Introduction to Programming with Python and Java",
-  "Machine Learning Training (Internshala)",
-  "Web Development",
-  "Mastering Generative AI & LLMs",
-  "Cloud Infrastructure (Oracle)",
-  "Responsible & Safe AI (NPTEL)"
+  "Associate Reactive Developer – OutSystems",
+  "Introduction to MongoDB – MongoDB",
+  "JavaScript (Basics) – HackerRank",
+  "Angular (Basics) – HackerRank",
+  "React (Basics) – HackerRank",
+  "SQL & Technical Certifications – HackerRank / Udemy"
 ];
 
 const SkillsSection = () => {
   return (
     <section className="py-24 px-6 bg-background relative overflow-hidden" id="skills">
-      {/* Background Elements */}
       <div className="absolute inset-0 z-0">
         <div className="absolute bottom-[-20%] left-[-10%] w-[50%] h-[50%] bg-glow-primary rounded-full blur-[150px] opacity-40" />
       </div>
 
       <div className="max-w-6xl mx-auto relative z-10">
-        {/* Section Header */}
         <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: 20 }}
@@ -58,12 +56,10 @@ const SkillsSection = () => {
             Skills & <span className="text-accent">Expertise</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Technical proficiencies developed through academic projects, 
-            internships, and continuous learning.
+            Technical proficiencies developed through 2+ years of professional experience in frontend and low-code development.
           </p>
         </motion.div>
 
-        {/* Skills Grid */}
         <div className="grid md:grid-cols-2 gap-6 mb-16">
           {skillCategories.map((category, index) => (
             <motion.div
@@ -99,7 +95,6 @@ const SkillsSection = () => {
           ))}
         </div>
 
-        {/* Certifications */}
         <motion.div
           className="bg-card/30 backdrop-blur-sm border border-border/50 rounded-2xl p-8"
           initial={{ opacity: 0, y: 30 }}
