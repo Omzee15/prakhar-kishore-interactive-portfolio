@@ -1,15 +1,14 @@
 import { motion } from "framer-motion";
 import HyperTextParagraph from "@/components/ui/hyper-text-with-decryption";
-import { Github, Linkedin, Mail, Phone, ChevronDown } from "lucide-react";
+import { Github, Linkedin, Mail, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const HeroSection = () => {
-  const bio = `Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning with hands-on experience in building and deploying ML models. Developed projects in transliteration, classification, recommendation, and regression using Python, Flask, and scikit-learn. Skilled in model training, data preprocessing, and evaluation. Seeking AI/ML internship to apply practical knowledge in real-world applications.`;
+  const bio = `Software Engineer with over 2 years of experience in frontend development and low-code application development. Specializes in building efficient, scalable, and user-focused web applications using React and Angular. Proficient in TypeScript, JavaScript, Redux, and Material-UI. Recognized as a Top Performer in OutSystems Developer School with a strong track record of continuous growth and technical excellence.`;
 
   const triggers = [
-    "Artificial", "Intelligence", "Machine", "Learning", 
-    "Python", "Flask", "scikit-learn", "transliteration",
-    "classification", "recommendation", "regression"
+    "React", "Angular", "TypeScript", "JavaScript",
+    "Redux", "OutSystems", "frontend", "scalable"
   ];
 
   return (
@@ -18,8 +17,6 @@ const HeroSection = () => {
       <div className="absolute inset-0 z-0">
         <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] bg-glow-primary rounded-full blur-[150px] animate-pulse-slow" />
         <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-glow-accent rounded-full blur-[120px] animate-pulse-slow" />
-        
-        {/* Grid Pattern */}
         <div 
           className="absolute inset-0 opacity-[0.03]"
           style={{
@@ -29,14 +26,12 @@ const HeroSection = () => {
         />
       </div>
 
-      {/* Content */}
       <div className="relative z-10 max-w-5xl mx-auto px-6 py-20">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          {/* Status Pill */}
           <div className="flex justify-center md:justify-start mb-8">
             <div className="bg-card/50 backdrop-blur-xl border border-border/50 shadow-lg px-4 py-2 rounded-full flex items-center gap-3">
               <span className="relative flex h-2.5 w-2.5">
@@ -49,27 +44,24 @@ const HeroSection = () => {
             </div>
           </div>
 
-          {/* Name */}
           <motion.h1 
             className="text-5xl md:text-7xl lg:text-8xl font-bold text-foreground mb-4 tracking-tight"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.6 }}
           >
-            Prakhar<span className="text-accent">.</span>Kishore
+            Yash<span className="text-accent">.</span>Doifode
           </motion.h1>
 
-          {/* Title */}
           <motion.p
             className="text-xl md:text-2xl text-muted-foreground font-light mb-8"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.6 }}
           >
-            AI/ML Engineer • Full-Stack Developer
+            Software Engineer • Frontend Developer • Low-Code Specialist
           </motion.p>
 
-          {/* Bio with HyperText */}
           <motion.div
             className="bg-card/30 backdrop-blur-xl border border-border/30 rounded-2xl p-6 md:p-10 mb-10 shadow-2xl"
             initial={{ opacity: 0, y: 20 }}
@@ -86,7 +78,6 @@ const HeroSection = () => {
             </p>
           </motion.div>
 
-          {/* Social Links */}
           <motion.div
             className="flex flex-wrap gap-4 justify-center md:justify-start"
             initial={{ opacity: 0, y: 20 }}
@@ -94,33 +85,26 @@ const HeroSection = () => {
             transition={{ delay: 0.5, duration: 0.6 }}
           >
             <Button variant="default" size="lg" asChild className="gap-2">
-              <a href="https://github.com/Varun200410" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/yashdoifode" target="_blank" rel="noopener noreferrer">
                 <Github className="w-5 h-5" />
                 GitHub
               </a>
             </Button>
             <Button variant="outline" size="lg" asChild className="gap-2">
-              <a href="https://www.linkedin.com/in/prakhar-kishore-130b30266" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/yash-doifode" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="w-5 h-5" />
                 LinkedIn
               </a>
             </Button>
             <Button variant="ghost" size="lg" asChild className="gap-2">
-              <a href="mailto:prakharkishore8@gmail.com">
+              <a href="mailto:yashdoifode@gmail.com">
                 <Mail className="w-5 h-5" />
                 Email
-              </a>
-            </Button>
-            <Button variant="ghost" size="lg" asChild className="gap-2">
-              <a href="tel:8102802004">
-                <Phone className="w-5 h-5" />
-                Call
               </a>
             </Button>
           </motion.div>
         </motion.div>
 
-        {/* Scroll Indicator */}
         <motion.div 
           className="absolute bottom-10 left-1/2 -translate-x-1/2"
           animate={{ y: [0, 10, 0] }}

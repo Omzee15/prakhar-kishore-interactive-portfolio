@@ -13,7 +13,7 @@ const Footer = () => {
           transition={{ duration: 0.6 }}
         >
           <p className="text-muted-foreground text-sm">
-            © 2024 Prakhar Kishore. All rights reserved.
+            © 2024 Yash Doifode. All rights reserved.
           </p>
           <p className="text-muted-foreground text-sm flex items-center gap-2">
             Built with <Heart className="w-4 h-4 text-accent fill-accent" /> using React & Tailwind
